@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Details</title>
+    <link rel="stylesheet" href="/style.css"/>
+</head>
+<body>
+
+    <h1 class="main-heading">Here is Your Post in Detail</h1>
+
+    <div class="detail-card">
+
+        <p class="post-id">
+            <strong>Post ID:</strong> <%= post.id %>
+        </p>
+
+        <div class="post">
+            <h3 class="user">@<%=post.username%></h3>
+
+            <h4 class="detail-content"><%=post.content%></h4>
+        </div>
+
+        <div class="back-container">
+            <a class="back-btn" href="/posts">← Back to All Posts</a>
+        </div>
+
+    </div>
+
+</body>
+</html>
